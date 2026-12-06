@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_nyctaxi_trips
+    description: Courses de taxi nettoyées (fare et distance positives, dates cohérentes).
+    columns:
+      - name: pickup_at
+        tests: [not_null]
+      - name: dropoff_at
+        tests: [not_null]
+      - name: fare_amount
+        tests: [not_null]

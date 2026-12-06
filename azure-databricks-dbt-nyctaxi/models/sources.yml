@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: samples_nyctaxi
+    description: Dataset NYC Taxi fourni par défaut dans Databricks (catalogue samples).
+    database: samples
+    schema: nyctaxi
+    tables:
+      - name: trips

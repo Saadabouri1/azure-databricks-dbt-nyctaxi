@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_daily_revenue
+    description: Indicateurs journaliers de l'activité taxi.
+    columns:
+      - name: trip_date
+        tests: [unique, not_null]
+      - name: total_trips
+        tests: [not_null]
+  - name: mart_zone_performance
+    description: Indicateurs par zone de prise en charge.
+    columns:
+      - name: pickup_zip
+        tests: [unique, not_null]
